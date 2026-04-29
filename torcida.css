@@ -1,0 +1,90 @@
+body {
+  background-color: rgb(255, 255, 255);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: rgb(255, 255, 255);
+}
+header {
+  background-color: rgb(66, 66, 66);
+  padding: 50px;
+}
+nav {
+  display: flex;
+  gap: 1500px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 710px;
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #7a7979;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+nav a:hover {
+  color: rgb(51, 47, 47);
+}
+body {
+  background-color: rgb(0, 0, 0);
+}
+h2 {
+  font-size: 45px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  padding: 30px;
+}
+.fiel {
+  display: flex;
+  gap: 150px;
+  padding-left: 20px;
+
+}
+span {
+
+border: solid 2px white;
+border-radius: 10px;
+}
+.logo {
+  position: absolute;
+  top: 25px;
+  left: 440px;
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 90px; /* ajusta o tamanho */
+  height: auto;
+  margin-right: 10px;
+}
+
+.logo span {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo2 {
+  position: absolute;
+  top: 25px;
+  left: 1370px;
+  display: flex;
+  align-items: center;
+}
+
+.logo2 img {
+  width: 90px; /* ajusta o tamanho */
+  height: auto;
+  margin-right: 10px;
+}
+
+.logo2 span {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
